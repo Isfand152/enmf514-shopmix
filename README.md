@@ -13,7 +13,7 @@ and staying within market limits.
   Nwobodo-Anyadiegwu, E. N. (2023), *Linear and Integer Programming for Production Optimisation in an
   Aluminum Company*, Proc. IEOM Int. Conf. on Smart Mobility and Vehicle Electrification, Detroit,
   DOI 10.46254/EV01.20230058 (Tables 1-4).
-* **Hosted demo:** [hosted link to be added]
+* **Hosted demo:** https://enmf514-group3-shopmix.streamlit.app/
 
 ## Files
 
