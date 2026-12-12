@@ -1,0 +1,5 @@
+Product,Current profit,Plan unchanged from,to,Plan just below,Plan just above
+Sliding window,1720.0,0.0,7980.0,-,3 / 0 / 24 / 0
+Casement window,4000.0,3990.0,13960.0,0 / 0 / 30 / 0,0 / 10 / 0 / 0
+Projected window,3990.0,1210.0,4000.0,0 / 0 / 10 / 10,0 / 0 / 30 / 0
+Door,2970.0,0.0,7980.0,-,0 / 0 / 10 / 10

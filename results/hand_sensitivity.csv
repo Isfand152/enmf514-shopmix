@@ -1,0 +1,9 @@
+Type,Name,Final value,Reduced cost / Shadow price,Objective coeff. / RHS,Allowable increase,Allowable decrease
+Variable,x1 sliding,0.0,5729.423076923077,1720.0,5729.423076923077,inf
+Variable,x2 casement,1.9230769230769231,0.0,4000.0,9965.0,409.0
+Variable,x3 projected,28.26923076923077,0.0,3990.0,454.44444444444446,2785.3684210526317
+Variable,x4 door,0.0,5088.653846153846,2970.0,5088.653846153846,inf
+Constraint,Aluminium sheet (m²),30.0,3832.6923076923076,30.0,5.0,21.0
+Constraint,Cutting (h),10.01923076923077,0.0,28.0,inf,17.98076923076923
+Constraint,Drilling (h),7.0,786.5384615384615,7.0,16.333333333333332,1.0
+Constraint,Milling (h),6.615384615384615,0.0,21.0,inf,14.384615384615385

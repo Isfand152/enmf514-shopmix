@@ -1,0 +1,86 @@
+Value,Status,Profit ILP,Plan ILP,Limiting,Profit LP
+0.0,OPTIMAL,0.0,0 / 0 / 0 / 0,Drilling,0.0
+0.25,OPTIMAL,3990.0,0 / 0 / 1 / 0,Drilling,4987.5
+0.5,OPTIMAL,7980.0,0 / 0 / 2 / 0,Drilling,9975.0
+0.75,OPTIMAL,11970.0,0 / 0 / 3 / 0,Drilling,14962.5
+1.0,OPTIMAL,19950.0,0 / 0 / 5 / 0,Drilling,19950.0
+1.25,OPTIMAL,23940.0,0 / 0 / 6 / 0,Drilling,24937.5
+1.5,OPTIMAL,27930.0,0 / 0 / 7 / 0,Drilling,29925.0
+1.75,OPTIMAL,31920.0,0 / 0 / 8 / 0,Drilling,34912.5
+2.0,OPTIMAL,39900.0,0 / 0 / 10 / 0,Drilling,39900.0
+2.25,OPTIMAL,43890.0,0 / 0 / 11 / 0,Drilling,44887.5
+2.5,OPTIMAL,47880.0,0 / 0 / 12 / 0,Drilling,49875.0
+2.75,OPTIMAL,51870.0,0 / 0 / 13 / 0,Drilling,54862.5
+3.0,OPTIMAL,59850.0,0 / 0 / 15 / 0,Drilling,59850.0
+3.25,OPTIMAL,63840.0,0 / 0 / 16 / 0,Drilling,64837.5
+3.5,OPTIMAL,67830.0,0 / 0 / 17 / 0,Drilling,69825.0
+3.75,OPTIMAL,71820.0,0 / 0 / 18 / 0,Drilling,74812.5
+4.0,OPTIMAL,79800.0,0 / 0 / 20 / 0,Drilling,79800.0
+4.25,OPTIMAL,83790.0,0 / 0 / 21 / 0,Drilling,84787.5
+4.5,OPTIMAL,87780.0,0 / 0 / 22 / 0,Drilling,89775.0
+4.75,OPTIMAL,91770.0,0 / 0 / 23 / 0,Drilling,94762.5
+5.0,OPTIMAL,99750.0,0 / 0 / 25 / 0,Drilling,99750.0
+5.25,OPTIMAL,103740.0,0 / 0 / 26 / 0,Drilling,104737.5
+5.5,OPTIMAL,107730.0,0 / 0 / 27 / 0,Drilling,109725.0
+5.75,OPTIMAL,111720.0,0 / 0 / 28 / 0,Drilling,114712.5
+6.0,OPTIMAL,119700.0,0 / 0 / 30 / 0,"Aluminium sheet, Drilling",119700.0
+6.25,OPTIMAL,119700.0,0 / 0 / 30 / 0,Aluminium sheet,119896.63
+6.5,OPTIMAL,119710.0,0 / 1 / 29 / 0,"Aluminium sheet, Drilling",120093.27
+6.75,OPTIMAL,119710.0,0 / 1 / 29 / 0,Aluminium sheet,120289.9
+7.0,OPTIMAL,119720.0,0 / 2 / 28 / 0,"Aluminium sheet, Drilling",120486.54
+7.25,OPTIMAL,119720.0,0 / 2 / 28 / 0,Aluminium sheet,120683.17
+7.5,OPTIMAL,119730.0,0 / 3 / 27 / 0,"Aluminium sheet, Drilling",120879.81
+7.75,OPTIMAL,119730.0,0 / 3 / 27 / 0,Aluminium sheet,121076.44
+8.0,OPTIMAL,119740.0,0 / 4 / 26 / 0,"Aluminium sheet, Drilling",121273.08
+8.25,OPTIMAL,119740.0,0 / 4 / 26 / 0,Aluminium sheet,121469.71
+8.5,OPTIMAL,119750.0,0 / 5 / 25 / 0,"Aluminium sheet, Drilling",121666.35
+8.75,OPTIMAL,119750.0,0 / 5 / 25 / 0,Aluminium sheet,121862.98
+9.0,OPTIMAL,119760.0,0 / 6 / 24 / 0,"Aluminium sheet, Drilling",122059.62
+9.25,OPTIMAL,119760.0,0 / 6 / 24 / 0,Aluminium sheet,122256.25
+9.5,OPTIMAL,119770.0,0 / 7 / 23 / 0,"Aluminium sheet, Drilling",122452.88
+9.75,OPTIMAL,119770.0,0 / 7 / 23 / 0,Aluminium sheet,122649.52
+10.0,OPTIMAL,119780.0,0 / 8 / 22 / 0,"Aluminium sheet, Drilling",122846.15
+10.25,OPTIMAL,119780.0,0 / 8 / 22 / 0,Aluminium sheet,123042.79
+10.5,OPTIMAL,119790.0,0 / 9 / 21 / 0,Drilling,123239.42
+10.75,OPTIMAL,119790.0,0 / 9 / 21 / 0,several resources together,123436.06
+11.0,OPTIMAL,119800.0,0 / 10 / 20 / 0,Drilling,123632.69
+11.25,OPTIMAL,123790.0,0 / 10 / 21 / 0,"Aluminium sheet, Drilling",123829.33
+11.5,OPTIMAL,123790.0,0 / 10 / 21 / 0,Aluminium sheet,124025.96
+11.75,OPTIMAL,123800.0,0 / 11 / 20 / 0,"Aluminium sheet, Drilling",124222.6
+12.0,OPTIMAL,123800.0,0 / 11 / 20 / 0,Aluminium sheet,124419.23
+12.25,OPTIMAL,123810.0,0 / 12 / 19 / 0,"Aluminium sheet, Drilling",124615.87
+12.5,OPTIMAL,123810.0,0 / 12 / 19 / 0,Aluminium sheet,124812.5
+12.75,OPTIMAL,123820.0,0 / 13 / 18 / 0,"Aluminium sheet, Drilling",125009.13
+13.0,OPTIMAL,123820.0,0 / 13 / 18 / 0,Aluminium sheet,125205.77
+13.25,OPTIMAL,123830.0,0 / 14 / 17 / 0,"Aluminium sheet, Drilling",125402.4
+13.5,OPTIMAL,123830.0,0 / 14 / 17 / 0,Aluminium sheet,125599.04
+13.75,OPTIMAL,123840.0,0 / 15 / 16 / 0,"Aluminium sheet, Drilling",125795.67
+14.0,OPTIMAL,123840.0,0 / 15 / 16 / 0,Aluminium sheet,125992.31
+14.25,OPTIMAL,123850.0,0 / 16 / 15 / 0,"Aluminium sheet, Drilling",126188.94
+14.5,OPTIMAL,123850.0,0 / 16 / 15 / 0,Aluminium sheet,126385.58
+14.75,OPTIMAL,123860.0,0 / 17 / 14 / 0,"Aluminium sheet, Drilling",126582.21
+15.0,OPTIMAL,123860.0,0 / 17 / 14 / 0,Aluminium sheet,126778.85
+15.25,OPTIMAL,123870.0,0 / 18 / 13 / 0,"Aluminium sheet, Drilling",126975.48
+15.5,OPTIMAL,123870.0,0 / 18 / 13 / 0,Aluminium sheet,127172.12
+15.75,OPTIMAL,123880.0,0 / 19 / 12 / 0,Drilling,127368.75
+16.0,OPTIMAL,123880.0,0 / 19 / 12 / 0,several resources together,127565.38
+16.25,OPTIMAL,123890.0,0 / 20 / 11 / 0,Drilling,127762.02
+16.5,OPTIMAL,127880.0,0 / 20 / 12 / 0,"Aluminium sheet, Drilling",127958.65
+16.75,OPTIMAL,127880.0,0 / 20 / 12 / 0,Aluminium sheet,128155.29
+17.0,OPTIMAL,127890.0,0 / 21 / 11 / 0,"Aluminium sheet, Drilling",128351.92
+17.25,OPTIMAL,127890.0,0 / 21 / 11 / 0,Aluminium sheet,128548.56
+17.5,OPTIMAL,127900.0,0 / 22 / 10 / 0,"Aluminium sheet, Drilling",128745.19
+17.75,OPTIMAL,127900.0,0 / 22 / 10 / 0,Aluminium sheet,128941.83
+18.0,OPTIMAL,127910.0,0 / 23 / 9 / 0,"Aluminium sheet, Drilling",129138.46
+18.25,OPTIMAL,127910.0,0 / 23 / 9 / 0,Aluminium sheet,129335.1
+18.5,OPTIMAL,127920.0,0 / 24 / 8 / 0,"Aluminium sheet, Drilling",129531.73
+18.75,OPTIMAL,127920.0,0 / 24 / 8 / 0,Aluminium sheet,129728.37
+19.0,OPTIMAL,127930.0,0 / 25 / 7 / 0,"Aluminium sheet, Drilling",129925.0
+19.25,OPTIMAL,127930.0,0 / 25 / 7 / 0,Aluminium sheet,130121.63
+19.5,OPTIMAL,127940.0,0 / 26 / 6 / 0,"Aluminium sheet, Drilling",130318.27
+19.75,OPTIMAL,127940.0,0 / 26 / 6 / 0,Aluminium sheet,130514.9
+20.0,OPTIMAL,127950.0,0 / 27 / 5 / 0,"Aluminium sheet, Drilling",130711.54
+20.25,OPTIMAL,127950.0,0 / 27 / 5 / 0,Aluminium sheet,130908.17
+20.5,OPTIMAL,127960.0,0 / 28 / 4 / 0,"Aluminium sheet, Drilling",131104.81
+20.75,OPTIMAL,127960.0,0 / 28 / 4 / 0,Aluminium sheet,131301.44
+21.0,OPTIMAL,127970.0,0 / 29 / 3 / 0,Drilling,131498.08

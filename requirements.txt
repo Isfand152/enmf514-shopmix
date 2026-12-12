@@ -1,0 +1,9 @@
+# ShopMix Optimizer dependencies (Python 3.11-3.13; tested on Python 3.13)
+# Versions used for every result in the report are shown on the right.
+streamlit>=1.50,<2      # tested 1.67.0
+ortools>=9.10,<10       # tested 9.15.6755 (includes the CBC and GLOP solvers, no separate install)
+pandas>=2.0,<3          # tested 2.3.3
+openpyxl>=3.1,<4        # tested 3.1.5
+altair>=5               # tested 6.3.0
+numpy>=1.26             # tested with the pandas install; used only by reproduce_results.py --scaling
+scipy>=1.11             # tested 1.18.1; optional, used only for the cross-check in hand_calculations.py

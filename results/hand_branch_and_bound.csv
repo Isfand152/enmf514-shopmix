@@ -1,0 +1,10 @@
+Node,Parent,Added constraint,LP solution x1/x2/x3/x4,LP bound Z,Decision
+1,-,Root: LP relaxation,0 / 1.9231 / 28.2692 / 0,120486.54,Branch on x2 = 1.9231
+2,1,x2 <= 1,0 / 1 / 29.1 / 0,120109.0,Branch on x3 = 29.1000
+3,2,x3 <= 29,0 / 1 / 29 / 0.05,119858.5,Branch on x4 = 0.0500
+4,3,x4 <= 0,0.0556 / 1 / 29 / 0,119805.56,Branch on x1 = 0.0556
+5,4,x1 <= 0,0 / 1 / 29 / 0,119710.0,Whole numbers: new incumbent
+6,4,x1 >= 1,1 / 1 / 27.3 / 0,114647.0,"Pruned: bound 114,647.00 <= incumbent 119,710"
+7,3,x4 >= 1,0 / 1 / 27.1 / 1,115099.0,"Pruned: bound 115,099.00 <= incumbent 119,710"
+8,2,x3 >= 30,0 / 0 / 30 / 0,119700.0,"Pruned: bound 119,700.00 <= incumbent 119,710"
+9,1,x2 >= 2,0 / 2 / 28 / 0,119720.0,Whole numbers: new incumbent

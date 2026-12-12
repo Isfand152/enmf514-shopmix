@@ -1,0 +1,44 @@
+Standard form: add slack s1..s4 (aluminium, cutting, drilling, milling) to each <= constraint.
+
+Initial tableau (basis = slacks, all x = 0, Z = 0)
+Basic |        x1 |        x2 |        x3 |        x4 |        s1 |        s2 |        s3 |        s4 |       RHS
+    Z |    -1,720 |    -4,000 |    -3,990 |    -2,970 |         0 |         0 |         0 |         0 |         0
+   s1 |       1.8 |       0.9 |         1 |         2 |         1 |         0 |         0 |         0 |        30
+   s2 |       0.5 |       0.8 |       0.3 |       0.6 |         0 |         1 |         0 |         0 |        28
+   s3 |       0.7 |       0.7 |       0.2 |       0.5 |         0 |         0 |         1 |         0 |         7
+   s4 |       0.2 |       0.5 |       0.2 |       0.3 |         0 |         0 |         0 |         1 |        21
+
+Iteration 1: most negative Row 0 entry is -4,000 -> x2 enters.
+  Minimum-ratio test (RHS / pivot-column entry): s1: 33.3333, s2: 35, s3: 10, s4: 42
+  Smallest ratio 10 -> s3 leaves; pivot element = 0.7.
+Tableau after iteration 1
+Basic |        x1 |        x2 |        x3 |        x4 |        s1 |        s2 |        s3 |        s4 |       RHS
+    Z |     2,280 |         0 | -2,847.1429 | -112.8571 |         0 |         0 | 5,714.2857 |         0 |    40,000
+   s1 |       0.9 |         0 |    0.7429 |    1.3571 |         1 |         0 |   -1.2857 |         0 |        21
+   s2 |      -0.3 |         0 |    0.0714 |    0.0286 |         0 |         1 |   -1.1429 |         0 |        20
+   x2 |         1 |         1 |    0.2857 |    0.7143 |         0 |         0 |    1.4286 |         0 |        10
+   s4 |      -0.3 |         0 |    0.0571 |   -0.0571 |         0 |         0 |   -0.7143 |         1 |        16
+
+Iteration 2: most negative Row 0 entry is -2,847.1429 -> x3 enters.
+  Minimum-ratio test (RHS / pivot-column entry): s1: 28.2692, s2: 280, x2: 35, s4: 280
+  Smallest ratio 28.2692 -> s1 leaves; pivot element = 0.7429.
+Tableau after iteration 2
+Basic |        x1 |        x2 |        x3 |        x4 |        s1 |        s2 |        s3 |        s4 |       RHS
+    Z | 5,729.4231 |         0 |         0 | 5,088.6538 | 3,832.6923 |         0 |  786.5385 |         0 | 120,486.5385
+   x3 |    1.2115 |         0 |         1 |    1.8269 |    1.3462 |         0 |   -1.7308 |         0 |   28.2692
+   s2 |   -0.3865 |         0 |         0 |   -0.1019 |   -0.0962 |         1 |   -1.0192 |         0 |   17.9808
+   x2 |    0.6538 |         1 |         0 |    0.1923 |   -0.3846 |         0 |    1.9231 |         0 |    1.9231
+   s4 |   -0.3692 |         0 |         0 |   -0.1615 |   -0.0769 |         0 |   -0.6154 |         1 |   14.3846
+
+Row 0 has no negative entry -> STOP, the basic feasible solution is optimal.
+Reading the final tableau:
+  x1 = 0, x2 = 1.9231, x3 = 28.2692, x4 = 0, s1 = 0, s2 = 17.9808, s3 = 0, s4 = 14.3846, Z = 120,486.5385
+  Shadow prices = Row 0 entries under the slack columns: Aluminium sheet (m²): 3,832.6923, Cutting (h): 0, Drilling (h): 786.5385, Milling (h): 0
+  Reduced costs = Row 0 entries under non-basic x columns: x1: 5,729.4231, x4: 5,088.6538
+
+Dual LP: minimize W = 30 y1 + 28 y2 + 7 y3 + 21 y4 subject to A^T y >= c, y >= 0.
+  Dual solution y = (3,832.6923, 0, 786.5385, 0); W = 120,486.5385 = Z = 120,486.5385 (strong duality).
+  x1 sliding: sum a_ij y_i = 7,449.4231 >= 1,720, surplus 5,729.4231
+  x2 casement: sum a_ij y_i = 4,000 >= 4,000, surplus 0
+  x3 projected: sum a_ij y_i = 3,990 >= 3,990, surplus 0
+  x4 door: sum a_ij y_i = 8,058.6538 >= 2,970, surplus 5,088.6538
