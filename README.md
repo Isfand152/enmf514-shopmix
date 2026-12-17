@@ -1,6 +1,6 @@
 # ShopMix Optimizer: daily product-mix planning (ENMF 514 Term Project, Fall 2026, Group 3)
 
-Group 3: Isfandyar Ahmad, Abdul Moheez, Paco Huang. Instructor: Nsuhoridem Jackson, University of Calgary.
+Group 3: Abdul Moheez (UCID 30180605), Isfandyar Ahmad (UCID 30196012), Paco Huang (UCID 30120271). Instructor: Prof. Nsuhoridem Jackson, University of Calgary.
 
 ShopMix tells a fabrication shop how many units of each product to make in a planning period to earn the
 most profit, without using more machine hours or material than are available, while meeting minimum orders
@@ -13,7 +13,8 @@ and staying within market limits.
   Nwobodo-Anyadiegwu, E. N. (2023), *Linear and Integer Programming for Production Optimisation in an
   Aluminum Company*, Proc. IEOM Int. Conf. on Smart Mobility and Vehicle Electrification, Detroit,
   DOI 10.46254/EV01.20230058 (Tables 1-4).
-* **Hosted demo:** https://enmf514-group3-shopmix.streamlit.app/
+* **Hosted demo:** https://enmf514-group3-shopmix.streamlit.app (no installation needed)
+* **Source code:** https://github.com/Isfand152/enmf514-shopmix
 
 ## Files
 
